@@ -1,0 +1,24 @@
+{
+    "name": "frugan-dev/debugbar-redbean",
+    "description": "RedBean ORM collector for PHP DebugBar",
+    "type": "library",
+    "keywords": ["redbean", "debugbar", "debug", "database", "orm", "collector"],
+    "homepage": "https://github.com/frugan-dev/debugbar-redbean",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Frugan",
+            "email": "dev@frugan.it"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "php-debugbar/php-debugbar": "^1.15 || ^2.0",
+        "gabordemooij/redbean": "^5.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "Frugan\\DebugbarRedbean\\": "src/"
+        }
+    }
+}
